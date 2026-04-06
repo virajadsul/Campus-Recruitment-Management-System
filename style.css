@@ -1,0 +1,62 @@
+body {
+  background:url("");
+  background-blend-mode: multiply;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.navbar-brand,
+      .offcanvas-title {
+        color: white !important; /* white text */
+        font-weight: bold;
+      }
+
+      .navbar-toggler {
+        border-color: white !important;
+      }
+
+      .navbar-toggler-icon {
+        filter: invert(1); /* makes the toggler icon white */
+      }
+
+      /* Button Styling */
+      .custom-btn {
+        color: white !important;
+        border: 2px solid white !important;
+      }
+
+      .custom-btn:hover {
+        background-color: white !important;
+        color: black !important;
+      }
+
+  .offcanvas {
+        background-color: #000000 !important; /* black sidebar */
+        color: white;
+      }
+
+
+/* ✅ Force show the Bootstrap toggler icon */
+.navbar-toggler {
+  border: 1px solid rgba(0, 0, 0, 0.2) !important;
+  background-color: transparent !important;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%280, 0, 0, 0.8%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: 100% !important;
+}
+
+
+
+/* Small screens - when sidebar is visible */
+@media (max-width: 992px) {
+  .offcanvas .custom-btn {
+    width: 90%;         /* almost full sidebar width */
+    padding: 15px 0;    /* more height */
+    font-size: 18px;    /* slightly larger text */
+  }
+}
+

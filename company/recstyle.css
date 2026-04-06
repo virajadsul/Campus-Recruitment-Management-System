@@ -1,0 +1,35 @@
+*
+{
+ padding:0px;
+ margin:0px;
+}
+
+.navbar-brand,
+      .offcanvas-title {
+        color: white !important; /* white text */
+        font-weight: bold;
+      }
+
+      .navbar-toggler {
+        border-color: white !important;
+      }
+
+      .navbar-toggler-icon {
+        filter: invert(1); /* makes the toggler icon white */
+      }
+
+      /* Button Styling */
+      .custom-btn {
+        color: white !important;
+        border: 2px solid white !important;
+      }
+
+      .custom-btn:hover {
+        background-color: white !important;
+        color: black !important;
+      }
+
+  .offcanvas {
+        background-color: #000000 !important; /* black sidebar */
+        color: white;
+      }
